@@ -1,9 +1,9 @@
 class Phase8 < Formula
   desc "Lua toolchain for PICO-8"
   homepage "https://horv.co/phase8/"
-  url "https://github.com/h0rv/phase8/archive/68f9aa6f0982082d341455e9633a375285ed03ab.tar.gz"
-  version "2026.12.09"
-  sha256 "415a50123df8deed1d1df213d435de0095c6d437262300ea3b6a6fcfaad92f62"
+  url "https://github.com/h0rv/phase8/archive/b2cee9bebfc351077164e0d19f15fffd3b0b8ac2.tar.gz"
+  version "2026.12.09.1"
+  sha256 "c6828dc7acde29c0f82447cf5556c636e5280e3f0fa5e3e6a037d43d4de59e1e"
 
   depends_on "lua"
 
