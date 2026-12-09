@@ -1,12 +1,11 @@
 class Phase8 < Formula
   desc "Lua toolchain for PICO-8"
   homepage "https://horv.co/phase8/"
-  url "https://github.com/h0rv/phase8/archive/b6e9118d7f6ead6ed4428ed7a5bb761339a37990.tar.gz"
-  version "2026.12.09.2"
-  sha256 "8a65d3c434b22482c7c42e35c9ee159b8eeeb65e7b63e6dcdea1f5f879f20d46"
+  url "https://github.com/h0rv/phase8/archive/6e2cbf2130b6978b237af66365c11a174d60f9bd.tar.gz"
+  version "2026.12.09.3"
+  sha256 "7e9e0aad3c3f90a27e9f2dce31545cbee89d8b532c54aaf7f89f7bbee7758886"
 
   depends_on "lua"
-  depends_on "tmux"
 
   def install
     libexec.install "dist/phase8.lua" => "phase8"
